@@ -14,7 +14,7 @@ Here you have:
 You can override hierarchy with Important attribute  important="yes" 
 
 ` <connectionStrings>`
-    `<add name="db" connectionString="data source=xxx;Initial Catalog=xxxx;Persist Security Info=True;User Id=000;Password=---;" providerName="System.Data.SqlClient" important="yes" />`
+    `<add name="db" connectionString="data source=xxx;Initial Catalog=xxxx;Persist Security Info=True;User Id=000;Password=---;" providerName="System.Data.SqlClient" lockItem="1" />`
 
 # Database based configuration
 use your implementation of KocStack.Configuration.GlobalConfigBase
