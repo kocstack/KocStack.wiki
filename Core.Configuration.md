@@ -11,7 +11,7 @@ Here you have:
 3.  environment variables ( default docker configuration)
 
 
-You can override hierarchy with Important attribute  important="yes" 
+You can override hierarchy with Important attribute  lockItem="1"
 
 ` <connectionStrings>`
     `<add name="db" connectionString="data source=xxx;Initial Catalog=xxxx;Persist Security Info=True;User Id=000;Password=---;" providerName="System.Data.SqlClient" lockItem="1" />`
