@@ -12,3 +12,7 @@ Take look at:
 - complicated data selection: Modify TableName
 - GetWherePart
 - see database query in GetDataTable*
+
+Custom formating:
+- FormatString
+- [Web.Grid.CustomColumns](Custom columns)
