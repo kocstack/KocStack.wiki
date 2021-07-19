@@ -11,4 +11,4 @@ Modify filter in:
 Take look at:
 - complicated data selection: Modify TableName
 - GetWherePart
-- see database select in GetDataTable*
+- see database query in GetDataTable*
