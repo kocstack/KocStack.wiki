@@ -14,5 +14,5 @@ Take look at:
 - see database query in GetDataTable*
 
 Custom formating:
-- FormatString
-- [Web.Grid.CustomColumns](Custom columns)
+- SimpleFormatString
+- [Custom columns](Web.WebGrid.CustomColums)
