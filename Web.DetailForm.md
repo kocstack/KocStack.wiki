@@ -1,3 +1,3 @@
 [Startup edit form implementation](startup)
 
-[Set column appearance] Default apperance
+[Set column appearance](Default apperance)
