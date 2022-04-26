@@ -5,3 +5,4 @@ Welcome to the KocStack wiki!
 [Web](Web)
 
 [Kocstack.Core.Xml](Kocstack.Core.Xml)
+[GlobalConfiguration](GlobalConfiguration)
