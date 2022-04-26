@@ -1,4 +1,4 @@
-In **Kocstack.Xml** is implemented some useful extension methods of `XmlElement, TextWriter, XmlTextReader`
+In **Kocstack.Core.Xml** is implemented some useful extension methods of `XmlElement, TextWriter, XmlTextReader`
 
 ## Loading XmlDocument
 
@@ -23,7 +23,7 @@ If SubElement does not exist, method returns null.
 For getting only value of SubElement Use (if you expect different type, search methods ends with Integer, Long etc.)
 `xd.DocumentElement.SubElementInnerText("Element1/Element2/ReturnElement");`
 
-**Kocstack.Xml** can work with atributes.
+**Kocstack.Core.Xml** can work with atributes.
 ### Getting value of atribute 
 
 `var Name = xd.DocumentElement.GetAttributeValue("name");`
@@ -36,6 +36,6 @@ It possible to returns atributes with specific types. Same as SubElements.
 
 ## Remove and Update elements
 
-In **Kocstack.Xml** is possilbe to find some Remove methods. All of them starts with „Remove“. Same is for Update methods. 
+In **Kocstack.Core.Xml** is possilbe to find some Remove methods. All of them starts with „Remove“. Same is for Update methods. 
 
 
