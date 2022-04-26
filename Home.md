@@ -4,4 +4,4 @@ Welcome to the KocStack wiki!
 
 [Web](Web)
 
-[Kocstack.Xml](Kocstack.Xml)
+[Kocstack.Core.Xml](Kocstack.Core.Xml)
