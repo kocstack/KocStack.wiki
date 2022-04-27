@@ -6,4 +6,5 @@ Welcome to the KocStack wiki!
 
 [Kocstack.Core.Xml](Kocstack.Core.Xml)
 
-[Global Configuration](GlobalConfiguration)
+[Global Configuration]("Global Configuration")
+
