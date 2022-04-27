@@ -81,7 +81,7 @@ If you need to control only some servers you need to insert special Keys -> It s
 Example:
 
 `
-INSERT INTO iszrconfig.global_config (ATTR_KEY,ATTR_VALUE,ATTR_NAME) VALUES (serverName123|MaxSizeBytes', '1' , 'serverName123|MaxSizeBytes');
+INSERT INTO myDB.global_config (ATTR_KEY,ATTR_VALUE,ATTR_NAME) VALUES (serverName123|MaxSizeBytes', '1' , 'serverName123|MaxSizeBytes');
 `
 
 These global parameters will be use only on server with name serverName123
