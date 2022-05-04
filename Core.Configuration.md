@@ -16,6 +16,12 @@ You can override hierarchy with lockItem attribute  lockItem="1"
 ` <connectionStrings>`
     `<add name="db" connectionString="data source=xxx;Initial Catalog=xxxx;Persist Security Info=True;User Id=000;Password=---;" providerName="System.Data.SqlClient" lockItem="1" />`
 
+## Simple encryption
+any part of .config file may be ecrypted with:
+{DECRYPT:_enrypted_base64_} 
+
+password / decrypt method you can specify with SetConfigurationFileName 
+
 # Database based configuration
 use your implementation of KocStack.Configuration.GlobalConfigBase
 - load data from the database, then in SetValues set your property
