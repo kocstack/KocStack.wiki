@@ -3,7 +3,8 @@ a) in query: firstname || ' '  || lastname as full_name
 b) in code: 
    Override GetDataTable
 
-`public override DataTable GetDataTable(string sql)
+
+public override DataTable GetDataTable(string sql)
 {
     var dt = base.GetDataTable(sql);
     var column_full_name = dt.Columns.Add("full_name", typeof(string));
@@ -14,7 +15,8 @@ b) in code:
         r[column_full_name] = $"{fn} {ln}";
     }
     return dt;
-}`
+}
+
 
 ### Code version:
 
