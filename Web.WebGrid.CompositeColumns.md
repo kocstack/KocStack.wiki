@@ -25,7 +25,7 @@ b) in code:
 * Simpler complex expressions compared to case when   
 
 #### Disadvantages:
-Cannot be used for filtering and sorting
+* Cannot be used for filtering and sorting
 
 
 
