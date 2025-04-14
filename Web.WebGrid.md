@@ -16,3 +16,4 @@ Take look at:
 Custom formating:
 - SimpleFormatString
 - [Custom columns](Web.WebGrid.CustomColums)
+- [Composite columns]
