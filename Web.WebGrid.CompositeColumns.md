@@ -20,9 +20,9 @@ b) in code:
 ### Code version:
 
 #### Advantages:
-Possibility of sharing code
-Possibility of using cache
-Simpler complex expressions compared to case when   
+* Possibility of sharing code
+* Possibility of using cache
+* Simpler complex expressions compared to case when   
 
 #### Disadvantages:
 Cannot be used for filtering and sorting
