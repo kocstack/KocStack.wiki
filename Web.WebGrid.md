@@ -1,11 +1,20 @@
-For easy use of grids use:
+## For easy use of grids use:
 `KocStack.Web.Mvc.EFTableController<T> `
 override 
 `public abstract DbContext GetDbContext();`
 
-Table "Product" has to have the primary key "ProductID" (TableName + ID), int or long
+Table "Product" has to have the primary key "ProductID" (TableName + ID), int or long.
+or set name of primary key in constructor.
 
-Modify filter in: 
+## Litle bit complicated example:
+In costructor:
+
+	TableName = @" (select user_id, firstname, lastname, company.name  from user left join company on user.company_id = company.company_id) my_view  "
+	PrimaryKey = "user_id"
+
+
+
+Modify filter and caption of columns in: 
 `public override GridDefinitionBase GetGridDefinition()`
 
 Take look at:
