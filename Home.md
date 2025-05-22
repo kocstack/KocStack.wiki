@@ -4,6 +4,8 @@ Welcome to the KocStack wiki!
 
 [Global Configuration](Global-Configuration)
 
+[Log](Core.Log)
+
 [Web](Web)
 
 [Kocstack.Core.Xml](Kocstack.Core.Xml)
