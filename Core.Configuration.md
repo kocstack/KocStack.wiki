@@ -11,11 +11,11 @@ Here you have:
 3.  environment variables ( default docker configuration)
 
 
-You can override hierarchy with lockItem attribute  lockItem="1"
-
-` <connectionStrings>`
-    `<add name="db" connectionString="data source=xxx;Initial Catalog=xxxx;Persist Security Info=True;User Id=000;Password=---;" providerName="System.Data.SqlClient" lockItem="1" />`
-
+You can override hierarchy with lockItem attribute  lockItem="1" of your appSettings / connectionStrings
+``` XML
+ <connectionStrings>
+    <add name="db" connectionString="data source=xxx;Initial Catalog=xxxx;Persist Security Info=True;User Id=000;Password=---;" providerName="System.Data.SqlClient" lockItem="1" />
+```
 ## Simple encryption
 any part of .config file may be ecrypted with:
 {DECRYPT:_enrypted_base64_} 
