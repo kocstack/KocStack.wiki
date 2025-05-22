@@ -1,28 +1,24 @@
-`@using KocStack.Data;`
+``` C#
+@using KocStack.Data;
+@using KocStack.Web.Grid;
+@using KocStack.Web.HtmlExtensions;
+@using KocStack.Web.Bootstrap;
+@using KocStack.Reflection;
 
-`@using KocStack.Web.Grid;`
+@model object
+@{
+    //ViewBag.Title = "DataCenter";
+    Layout = "~/Views/Shared/_LayoutK.cshtml";
+}
 
-`@using KocStack.Web.HtmlExtensions;`
+@Html.Partial("_menu")
+<h2>@ViewBag.Title</h2>
+<a asp-area="sys"></a>
 
-`@using KocStack.Web.Bootstrap;`
+<form id='itemForm' method='post' role='form' class='xform-inline' action="@Url.Action("Save")">
 
-`@using KocStack.Reflection;`
+    @FormItems.Create(Model, false, null, true, new FormItemsOptions() { AllowHidePK = true })
+    @(new FormActionPanel() { HideDelete = Model.TryGetPropertyValue("IsNew", false) })
 
-`@model object`
-`@{`
-    `//ViewBag.Title = "DataCenter";`
-    `Layout = "~/Views/Shared/_LayoutK.cshtml";`
-`}`
-
-`@Html.Partial("_menu")`
-
-`<h2>@ViewBag.Title</h2>`
-
-`<a asp-area="sys"></a>`
-
-`<form id='itemForm' method='post' role='form' class='xform-inline' action="@Url.Action("Save")">`
-
-    `@FormItems.Create(Model, false, null, true, new FormItemsOptions() { AllowHidePK = true })`
-    `@(new FormActionPanel() { HideDelete = Model.TryGetPropertyValue("IsNew", false) })`
-
-`</form>`
+</form>
+```
