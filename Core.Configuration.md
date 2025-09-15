@@ -25,3 +25,7 @@ password / decrypt method you can specify with SetConfigurationFileName
 # Database based configuration
 use your implementation of KocStack.Configuration.GlobalConfigBase
 - load data from the database, then in SetValues set your property
+
+# Helper functions:
+var mm = KocStack.Core.Configuration.ConnectionStringParser("url=https://server.x.com/aaa/bbb;login=myUser");
+mm.GetValue("url", "http://default.url.com/aa/bb");
