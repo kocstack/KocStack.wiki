@@ -7,8 +7,9 @@ Better use helper functions - GetInt, GetDouble.... with default
  
 Here you have: 
 1.  app/web.config file
-2.  hierarchy of kocstack(or custom).config files
-3.  environment variables ( default docker configuration)
+2.  hierarchy of kocstack(or custom).config files 
+3.  environment variables ( default docker configuration). 
+4.  `For mapped files / folders you can use __NEAREST_CONFIG_FILE parameter (or other specified in  nearest_config_file_key_name )` 
 
 
 You can override hierarchy with lockItem attribute  lockItem="1" of your appSettings / connectionStrings
