@@ -17,10 +17,19 @@ In costructor:
 Modify filter and caption of columns in: 
 `public override GridDefinitionBase GetGridDefinition()`
 
+Read params with: ReadFilterString
+
+
 ## Take look at:
 - complicated data selection: Modify TableName
 - GetWherePart
 - see database query in GetDataTable*
+
+## Main column properties
+  Options - flags, GridColumn.Options ( most important: OnlyFilter, NoDataColumn, FilterRange, FilterFlags, NoFilterColumn, GroupByColumn)
+
+  DefaultFilterValue ( if some value required, use Options |= GridColumn.Options.DisableEmptyValue)
+
 
 ## Custom formating:
 - SimpleFormatString
