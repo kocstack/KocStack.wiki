@@ -1,5 +1,8 @@
-[WebGrid](Web.WebGrid)
+# Web
 
-[WebGrid fatures](Web.WebGridFeatures)
+This page has moved to the updated bilingual guide. This address remains available for existing links.
 
-[Detail form](Web.DetailForm)
+- [English: First MVC CRUD and API application](EN-First-MVC-CRUD-and-API-application)
+- [Česky](CS-Zaciname-Web-a-API)
+
+Stránka byla přesunuta do aktualizované dvojjazyčné dokumentace. Původní adresa zůstává zachovaná.

@@ -1,0 +1,37 @@
+[Home / Úvod](Home)
+
+## Čeština
+
+- [KocStack — společná dokumentace Core a Web](CS-KocStack)
+- [Začínáme](CS-Zaciname)
+- [Architektura a konvence](CS-Architektura)
+- [Konfigurace a cache](CS-Konfigurace)
+- [Logování a diagnostika](CS-Logovani)
+- [Práce s databází](CS-Databaze)
+- [Historie změn a audit](CS-Historie-zmen)
+- [Controllery, CRUD a API](CS-Controllery)
+- [Gridy a tabulkové výstupy](CS-Gridy)
+- [Formuláře a webové prvky](CS-Formulare)
+- [Úlohy na pozadí a dávky](CS-Ulohy-na-pozadi)
+- [Bezpečnost a ochrana dat](CS-Bezpecnost)
+- [Pomocné funkce Core](CS-Core-pomocne-funkce)
+- [Praktické recepty a řešení potíží](CS-Recepty)
+- [Reference a údržba dokumentace](CS-Reference)
+
+## English
+
+- [KocStack — Core and Web documentation](EN-KocStack-Core-and-Web-documentation)
+- [Getting started](EN-Getting-started)
+- [Architecture and conventions](EN-Architecture-and-conventions)
+- [Configuration and caching](EN-Configuration-and-caching)
+- [Logging and diagnostics](EN-Logging-and-diagnostics)
+- [Database access](EN-Database-access)
+- [Change history and auditing](EN-Change-history-and-auditing)
+- [Controllers and CRUD](EN-Controllers-and-CRUD)
+- [Grids and tabular output](EN-Grids-and-tabular-output)
+- [Forms and web controls](EN-Forms-and-web-controls)
+- [Background work and batches](EN-Background-work-and-batches)
+- [Security and data protection](EN-Security-and-data-protection)
+- [Core utilities](EN-Core-utilities)
+- [Recipes and troubleshooting](EN-Recipes-and-troubleshooting)
+- [Reference and documentation maintenance](EN-Reference-and-documentation-maintenance)

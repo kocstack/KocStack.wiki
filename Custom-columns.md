@@ -1,13 +1,8 @@
-    public  class TimeOnlyColumn : GridColumn
-    {
-        public TimeOnlyColumn()
-        {
-        }
-        public override string MvcCellString(DataRow r)
-        {
-            var s = string.Format(System.Globalization.CultureInfo.InvariantCulture, "{0:0.00}", r[this.GetDataFieldName()]);
-            return s.Replace(".", ":");
-        }
-    }
+# Custom-columns
 
-Use it in GetGridDefinition
+This page has moved to the updated bilingual guide. This address remains available for existing links.
+
+- [English: Custom grid column rendering](EN-Custom-grid-column-rendering)
+- [Česky](CS-Gridy-Vlastni-sloupec)
+
+Stránka byla přesunuta do aktualizované dvojjazyčné dokumentace. Původní adresa zůstává zachovaná.

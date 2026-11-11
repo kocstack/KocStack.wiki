@@ -1,25 +1,8 @@
-## Default features
-filtering
-sorting
-CRUD
+# Web.WebGridFeatures
 
-## Requires configuration
-### exports:
-/mycontroller/getxls
+This page has moved to the updated bilingual guide. This address remains available for existing links.
 
-/mycontroller/getpdf
+- [English: CRUD API contracts](EN-CRUD-API-contracts)
+- [Česky](CS-Controllery-API)
 
-
-### json apis:
-``` C#
-/api/mycontroller/list - 
-[controller]/Item/{id}
-/[controller]/Add
-[controller]/Delete/{id}
-/[controller]/Save
-[controller]/schema
-[controller]/History/{id}
-/[controller]/LastChange/{id}
-``` 
-
-
+Stránka byla přesunuta do aktualizované dvojjazyčné dokumentace. Původní adresa zůstává zachovaná.

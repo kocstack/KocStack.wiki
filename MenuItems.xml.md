@@ -1,9 +1,8 @@
-For example
+# MenuItems.xml
 
-``` XML
-<menu> 
-	<item Type="LINK" Text="Home" Href="/"/>
-	<item Type="DROPDOWN" Text="Config" Href="#"/>
-	<item Type="DROPDOWNITEM" Text="User" Href="~/config/user"/>
-<\menu>
-``` 
+This page has moved to the updated bilingual guide. This address remains available for existing links.
+
+- [English: Styles, menus and localization](EN-Styles-menus-and-localization)
+- [Česky](CS-Formulare-Vzhled-menu-a-lokalizace)
+
+Stránka byla přesunuta do aktualizované dvojjazyčné dokumentace. Původní adresa zůstává zachovaná.

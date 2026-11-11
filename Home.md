@@ -1,15 +1,10 @@
-Welcome to the KocStack wiki!
+# KocStack documentation / Dokumentace KocStack
 
-[Configuration](Core.Configuration)
+## Choose a language / Zvolte jazyk
 
-[Global Configuration](Global-Configuration)
+- [Čeština](CS-KocStack)
+- [English](EN-KocStack-Core-and-Web-documentation)
 
-[Log](Core.Log)
+The Core and Web guides cover configuration, logging, data access, auditing, CRUD APIs, grids, forms, background processing and utilities. Each page links to its counterpart in the other language.
 
-[Web](Web)
-
-[Kocstack.Core.Xml](Kocstack.Core.Xml)
-
-[KocStack.Runtime.Serialization](KocStack.Runtime.Serialization)
-
-
+Návody pro Core a Web zahrnují konfiguraci, logování, databáze, audit, CRUD API, gridy, formuláře, práci na pozadí a pomocné funkce. Každá stránka odkazuje na druhou jazykovou verzi.

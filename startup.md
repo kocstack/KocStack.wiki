@@ -1,24 +1,8 @@
-``` C#
-@using KocStack.Data;
-@using KocStack.Web.Grid;
-@using KocStack.Web.HtmlExtensions;
-@using KocStack.Web.Bootstrap;
-@using KocStack.Reflection;
+# startup
 
-@model object
-@{
-    //ViewBag.Title = "DataCenter";
-    Layout = "~/Views/Shared/_LayoutK.cshtml";
-}
+This page has moved to the updated bilingual guide. This address remains available for existing links.
 
-@Html.Partial("_menu")
-<h2>@ViewBag.Title</h2>
-<a asp-area="sys"></a>
+- [English: Generated and customized forms](EN-Generated-and-customized-forms)
+- [Česky](CS-Formulare-Prvni-formular)
 
-<form id='itemForm' method='post' role='form' class='xform-inline' action="@Url.Action("Save")">
-
-    @FormItems.Create(Model, false, null, true, new FormItemsOptions() { AllowHidePK = true })
-    @(new FormActionPanel() { HideDelete = Model.TryGetPropertyValue("IsNew", false) })
-
-</form>
-```
+Stránka byla přesunuta do aktualizované dvojjazyčné dokumentace. Původní adresa zůstává zachovaná.
