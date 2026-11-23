@@ -25,6 +25,9 @@ Atribut označuje vlastnost včetně dědičnosti. EF dál čte a ukládá půvo
 
 Registrace doplní System.Text.Json pro MVC a HTTP JSON plus filtr vstupu/validace. Vlastní `JsonSerializerOptions` lze chránit `ProtectSensitiveValues()`. Newtonsoft výstup potřebuje `SensitiveContractResolver`, případně odpovídající ochranu vlastního resolveru. Samotný atribut nedonutí libovolný cizí serializer respektovat tento kontrakt.
 
+
+Serializační helpery `SensitiveJson` a `SensitiveContractResolver` patří do **Web**, i když zachovávají namespace `KocStack.Runtime.Serialization`. Core obsahuje atribut a reflexní redakci bez nového balíčku. Logger nemá metodu `WriteData`: bezpečný snímek serializujte explicitně a předejte původnímu `WriteMessage`. Aplikace pouze s Core může předat `SensitiveData.Snapshot` svému stávajícímu serializéru.
+
 ## Ukládání, grid a formulář
 
 Standardní CopyData s registrovanou HTTP ochranou rozlišuje vynechanou citlivou vlastnost od explicitně uvedené hodnoty včetně `null`. Vynechaná zachová starou hodnotu; mimo registrovanou vstupní cestu ji CopyData nepřepíše. Aplikace dál rozhoduje, kdo smí pole měnit.
@@ -34,8 +37,8 @@ Standardní CopyData s registrovanou HTTP ochranou rozlišuje vynechanou citlivo
 ## Bezpečné logování a audit
 
 ```csharp
-KocStack.Log.Logger.WriteData(KocStack.Log.Logger.LevelInfo,
-    "Změna nastavení", settings);
+KocStack.Log.Logger.WriteMessage(KocStack.Log.Logger.LevelInfo,
+    "Změna nastavení", KocStack.Runtime.Serialization.SensitiveJson.SerializeForLog(settings));
 string diagnostic = KocStack.Runtime.Serialization.SensitiveJson.SerializeForLog(settings);
 var metadata = KocStack.Web.Security.SensitiveHttpLog.Create(httpContext);
 ```

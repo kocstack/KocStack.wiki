@@ -28,8 +28,8 @@ With registered HTTP protection, standard CopyData distinguishes omitted fields 
 Standard EFTableController protects grid definitions before filtering/sorting and data before output. Generated forms omit sensitive fields. SQL aliases, anonymous projections, custom controllers, handwritten editors and export renderers must carry the protection explicitly; entity attributes do not automatically transfer to dictionaries or renamed columns.
 
 ```csharp
-KocStack.Log.Logger.WriteData(KocStack.Log.Logger.LevelInfo,
-    "Změna nastavení", settings);
+KocStack.Log.Logger.WriteMessage(KocStack.Log.Logger.LevelInfo,
+    "Změna nastavení", KocStack.Runtime.Serialization.SensitiveJson.SerializeForLog(settings));
 string diagnostic = KocStack.Runtime.Serialization.SensitiveJson.SerializeForLog(settings);
 var metadata = KocStack.Web.Security.SensitiveHttpLog.Create(httpContext);
 ```
@@ -39,3 +39,5 @@ The application supplies settings and httpContext. SensitiveHttpLog deliberately
 Audit redacts values before hooks and final serialization, including compression. A manual entry with no reliable source type redacts values conservatively. Custom sinks must preserve the contract.
 
 Pin compatible artifacts, register the host and serializers, inspect custom outputs/logs, then test with a unique dummy secret. Search every JSON response, validation/error output, grid, export, audit and log. Verify omitted versus explicit values, null, insert, update and delete while the original database value remains intact.
+
+`SensitiveJson` and `SensitiveContractResolver` are implemented in **Web**, while retaining the `KocStack.Runtime.Serialization` namespace. Core keeps the attribute and reflection-based redaction without a new package. Logger does not add `WriteData`: serialize the safe snapshot explicitly and pass it to the existing `WriteMessage`. Core-only applications can pass `SensitiveData.Snapshot` to their existing serializer.

@@ -180,7 +180,6 @@ Veřejné deklarace ve sdílených zdrojích. Dostupnost závisí na cíli, symb
 | `DataContractJsonSerializer.cs` | `KocStack.Runtime.Serialization` | `DataContractJsonSerializer` |
 | `DataContractSerializer.cs` | `KocStack.Runtime.Serialization` | `DataContractSerializer` |
 | `Extensions.cs` | `KocStack.Runtime.Serialization` | `Extensions` |
-| `SensitiveJson.cs` | `KocStack.Runtime.Serialization` | `SensitiveContractResolver`, `SensitiveJson` |
 | `SerializationHelper.cs` | `KocStack.Runtime.Serialization` | `SerializationHelper` |
 | `XmlSerializer.cs` | `KocStack.Runtime.Serialization` | `XmlSerializer` |
 

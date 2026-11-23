@@ -174,3 +174,9 @@ Veřejné deklarace ve sdílených zdrojích. Dostupnost závisí na cíli, symb
 | `SensitiveRequestFilter.cs` | `KocStack.Web.Security` | `SensitiveRequestFilter` |
 | `UserInfo.cs` | `KocStack.Web.Security` | `UserInfo` |
 | `UserKocPrincipal.cs` | `KocStack.Web.Security` | `UserKocPrincipal` |
+
+## Runtime/Serialization
+
+| Soubor | Namespace | Veřejné typy |
+|---|---|---|
+| `SensitiveJson.cs` | `KocStack.Runtime.Serialization` | `SensitiveContractResolver`, `SensitiveJson` |

@@ -174,3 +174,9 @@ Public declarations in shared sources. Availability depends on target, compilati
 | `SensitiveRequestFilter.cs` | `KocStack.Web.Security` | `SensitiveRequestFilter` |
 | `UserInfo.cs` | `KocStack.Web.Security` | `UserInfo` |
 | `UserKocPrincipal.cs` | `KocStack.Web.Security` | `UserKocPrincipal` |
+
+## Runtime/Serialization
+
+| File | Namespace | Public types |
+|---|---|---|
+| `SensitiveJson.cs` | `KocStack.Runtime.Serialization` | `SensitiveContractResolver`, `SensitiveJson` |

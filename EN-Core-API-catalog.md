@@ -180,7 +180,6 @@ Public declarations in shared sources. Availability depends on target, compilati
 | `DataContractJsonSerializer.cs` | `KocStack.Runtime.Serialization` | `DataContractJsonSerializer` |
 | `DataContractSerializer.cs` | `KocStack.Runtime.Serialization` | `DataContractSerializer` |
 | `Extensions.cs` | `KocStack.Runtime.Serialization` | `Extensions` |
-| `SensitiveJson.cs` | `KocStack.Runtime.Serialization` | `SensitiveContractResolver`, `SensitiveJson` |
 | `SerializationHelper.cs` | `KocStack.Runtime.Serialization` | `SerializationHelper` |
 | `XmlSerializer.cs` | `KocStack.Runtime.Serialization` | `XmlSerializer` |
 
