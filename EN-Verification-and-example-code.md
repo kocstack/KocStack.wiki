@@ -1,5 +1,7 @@
 # Verification and example code
 
+Update, 7 December 2026: previous test counts describe the pre-revert implementation. Current Sensitive support uses explicit serialization and generated audit configuration. Focused API/audit checks passed on .NET 8 and .NET 10; published packages were not verified.
+
 [Čeština](CS-Reference-Overeni-prikladu) · [English](EN-Verification-and-example-code) · [Home](Home)
 
 This guide was checked against inspected Core/Web shared sources. Public documentation omits private repository locations and application-specific deployment details.

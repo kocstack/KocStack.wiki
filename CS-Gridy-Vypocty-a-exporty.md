@@ -36,4 +36,4 @@ Pro malé sestavy je v odvozeném controlleru dostupné `GetGridModelFromJQGridR
 
 ## Co ověřit
 
-Porovnejte UI list, API a export při stejném filtru. Zkontrolujte počet řádků, datum/čas, číselné hodnoty, prázdné hodnoty, oprávnění a citlivé sloupce. U Sensitive zůstávají vlastní SQL aliasy a exportní renderery odpovědností aplikace; `ForceExport` nemá přebít ochranu frameworkové cesty.
+Porovnejte UI list, API a export při stejném filtru. Zkontrolujte počet řádků, datum/čas, číselné hodnoty, prázdné hodnoty, oprávnění a citlivé sloupce. U Sensitive zůstávají vlastní SQL aliasy a exportní renderery odpovědností aplikace; Citlivý sloupec musí chybět už v SQL projekci; samotný atribut ani `ForceExport` nefiltrují ruční export.

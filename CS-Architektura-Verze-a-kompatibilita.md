@@ -13,11 +13,11 @@
 | Web.Core.10 | Zdrojový projekt referencuje EF Core 10.0.0 |
 | Web.Core.10P | Referencuje EF Core 8.0.15; balíčková dependency pro net10 také uvádí EF8 |
 
-`KcsDbContext` v aktuálních společných zdrojích začíná pod `NET6_0_OR_GREATER`; nelze automaticky převzít moderní audit do historického cíle. Základní CRUD API je pod `NET5_0_OR_GREATER`. Sensitive hostitelská ochrana je pod `NET8_0_OR_GREATER`. Rozhodující je kombinace `.projitems`, symbolů a projektu, nikoli jen existence souboru.
+`KcsDbContext` v aktuálních společných zdrojích začíná pod `NET6_0_OR_GREATER`; nelze automaticky převzít moderní audit do historického cíle. Základní CRUD API je pod `NET5_0_OR_GREATER`. Standardní API výstupy jsou pod `NET5_0_OR_GREATER`; globální hostitelská ochrana Sensitive se nepoužívá. Rozhodující je kombinace `.projitems`, symbolů a projektu, nikoli jen existence souboru.
 
 ## Stav dokumentace
 
-Návody byly porovnány s dostupnými sdílenými zdroji. Vývojové změny Sensitive/1.1.0 nejsou zárukou vydání ani dostupnosti ve vašich balíčcích.
+Návody byly porovnány s dostupnými sdílenými zdroji. Dostupnost doplnění Sensitive je nutné ověřit v konkrétních balíčcích; dřívější globální hostitelská ochrana byla odstraněna.
 
 Existující aplikace mají různé připnuté balíčky. Před aktualizací zjistěte přímé i tranzitivní dependency, sjednoťte EF v datových projektech a ověřte API, audit i exporty. Nepřidávejte druhou verzi EF jen kvůli ukázce.
 
@@ -30,3 +30,5 @@ Existující aplikace mají různé připnuté balíčky. Před aktualizací zji
 5. Nové chování aktivujte explicitně, pokud to vyžaduje hostitel.
 
 Samotná kompilace není důkaz shody chování všech historických variant. Starší WCF/ASP.NET Framework návody držte u jejich cílové verze.
+
+Aktualizace 7. 12. 2026: zdrojový základ Core 1.0.5 a Web 1.0.6. Nové opravy API/auditu vyžadují další vydání. Dřívější globální ochrana hostitele byla odstraněna; postup popisuje [Sensitive](CS-Bezpecnost-Sensitive).

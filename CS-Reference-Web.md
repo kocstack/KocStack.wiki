@@ -135,7 +135,6 @@ Veřejné deklarace ve sdílených zdrojích. Dostupnost závisí na cíli, symb
 | `EFTableController.API.cs` | `KocStack.Web.Mvc` | `EFTableController<T>` |
 | `EFTableController.cs` | `KocStack.Web.Mvc` | `EFTableController<T>` |
 | `EFTableController.Ext.cs` | `KocStack.Web.Mvc` | `EFTableController<T>` |
-| `EFTableController.Sensitive.cs` | `KocStack.Web.Mvc` | `EFTableController<T>` |
 | `GridApiResponse.cs` | `KocStack.Web.Mvc` | `GridApiResponse` |
 | `HttpRequestPriority.cs` | `KocStack.Web.Mvc` | `HttpRequestPriority` |
 | `JsonStringResult.cs` | `KocStack.Web.Mvc` | `JsonStringResult` |
@@ -169,9 +168,6 @@ Veřejné deklarace ve sdílených zdrojích. Dostupnost závisí na cíli, symb
 | Soubor | Namespace | Veřejné typy |
 |---|---|---|
 | `LogOnModel.cs` | `KocStack.Web.Security` | `LogOnModel` |
-| `SensitiveHttpLog.cs` | `KocStack.Web.Security` | `SensitiveHttpLog` |
-| `SensitiveJsonOptions.cs` | `KocStack.Web.Security` | `SensitiveJsonOptions` |
-| `SensitiveRequestFilter.cs` | `KocStack.Web.Security` | `SensitiveRequestFilter` |
 | `UserInfo.cs` | `KocStack.Web.Security` | `UserInfo` |
 | `UserKocPrincipal.cs` | `KocStack.Web.Security` | `UserKocPrincipal` |
 

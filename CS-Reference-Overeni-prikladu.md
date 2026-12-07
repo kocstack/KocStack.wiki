@@ -1,5 +1,7 @@
 # Ověření příkladů a zdrojové ukázky
 
+Aktualizace 7. 12. 2026: předchozí počty testů jsou historický záznam před revertem. Aktuální Sensitive používá explicitní serializaci a generované auditní nastavení. Cílené kontroly API/auditu prošly na .NET 8 a .NET 10; nejde o ověření publikovaných balíčků.
+
 [Čeština](CS-Reference-Overeni-prikladu) · [English](EN-Verification-and-example-code) · [Home](Home)
 
 Dokumentace byla porovnána se sdílenými zdroji Core/Web. Veřejná verze neobsahuje privátní umístění repozitářů ani postupy pro konkrétní interní nasazení.
